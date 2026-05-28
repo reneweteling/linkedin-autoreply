@@ -1,0 +1,5 @@
+node_modules/
+messages.md
+.linkedin-cli-profile/
+.DS_Store
+.pnpm-store/

@@ -1,0 +1,21 @@
+{
+  "name": "linkedin-messaging",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LinkedIn berichten ophalen naar Markdown, beantwoorden via Claude Code, en na akkoord versturen via Playwright.",
+  "bin": {
+    "linkedin": "./cli.js"
+  },
+  "scripts": {
+    "fetch": "node cli.js fetch",
+    "send": "node cli.js send",
+    "login": "node cli.js login",
+    "start": "./start.sh"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "dependencies": {
+    "@inquirer/prompts": "^7.2.0",
+    "picocolors": "^1.1.1",
+    "playwright": "^1.49.0"
+  }
+}
